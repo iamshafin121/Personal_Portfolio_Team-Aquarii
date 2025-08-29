@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header {
+  height: 10vh;
+}
+
+.navbar {
+  padding: 16px;
+  background-color: #378345;
+  display: flex;
+  justify-content: space-around;
+}
+
+.navbar h1 {
+  margin: 0;
+  color: white;
+}
+
+.navbar nav > a {
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+  margin-left: 15px;
+  margin-right: 15px;
+}
+
+.navbar > a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #378345;
+  height: 35px;
+  width: 150px;
+  font-size: 24px;
+  border-radius: 5px;
+  background-color: white;
+  text-decoration: none;
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #378345;
+  color: white;
+  font-size: 24px;
+  height: 10vh;
+}
+
+main {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 80vh;
+}
+
+.image > img {
+  height: 499px;
+  width: 499px;
+}
+
+.content > h1 {
+  color: #378345;
+  font-size: 64px;
+}
+
+.content > p {
+  font-size: 24px;
+}
+
+.skill > h1 {
+  color: #378345;
+  font-size: 64px;
+}
+
+.skills {
+  display: flex;
+  justify-content: space-around;
+}
+
+.skills h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 10px;
+  margin: 8px;
+  height: 180px;
+  width: 180px;
+  background-color: #378345;
+}
+
+.form label {
+  font-size: 20px;
+  display: inline-block;
+  margin-bottom: 7px;
+}
+
+.form input {
+  width: 486px;
+  height: 52px;
+  border: 1px solid #378345;
+  border-radius: 5px;
+  font-size: 16px;
+  padding: 0px 10px;
+  margin-bottom: 20px;
+}
+
+.form button {
+  background-color: #378345;
+  color: white;
+  padding: 12px 60px;
+  border: none;
+  font-size: 20px;
+  border-radius: 5px;
+}
